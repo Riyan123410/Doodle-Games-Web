@@ -22,7 +22,7 @@ function App() {
   let Component;
 
   switch (window.location.hash) {
-    case "":
+    // case "":
     case "#":
       Component = <Home />
       break
@@ -37,6 +37,9 @@ function App() {
       break
     case "#connect4":
       Component = <Connect4 />
+      break
+    default:
+      Component = <Home />
       break
   }
 
